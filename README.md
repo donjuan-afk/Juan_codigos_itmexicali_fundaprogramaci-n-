@@ -1,3 +1,6 @@
+Nombre: Juan Manuel Arellano leiva
+No.control: 2649120
+
 # Juan_codigos_itmexicali_fundaprogramaci-n-
 Para subir mis tareas 
 
