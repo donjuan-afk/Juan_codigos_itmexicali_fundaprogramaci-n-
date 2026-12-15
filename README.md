@@ -15,9 +15,9 @@ Proyecto 2: Un programa que da los años vividos del usuario en días vividos a 
 ===========================================================================================================
 Descripción del Proyecto
 
-Proyecto 3: Mini Juego
+Proyecto 3: Control de inventario 
 
-Descripción: Programa en Python que desafía al usuario a adivinar un número generado aleatoriamente en un rango de 1 a 50, proporcionando pistas ("mayor" o "menor") y controlando un límite de intentos mediante estructuras de control de flujo.
+Descripción: Es un programa que pide el nombre del producto, su cantidad, precio, muestra si se registro el producto y escribes salir para terminar el progrma y muestra el producto mas caro. 
 
 Declaración de IA
 
